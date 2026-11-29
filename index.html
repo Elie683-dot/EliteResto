@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EliteResto — Restaurant à Kinshasa</title>
+  <meta name="description" content="EliteResto : cuisine congolaise et spécialités internationales à Kinshasa. Découvrez notre menu et réservez votre table.">
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+  <nav class="navigation-site">
+    <div class="conteneur">
+      <a class="marque" href="index.html"><img src="Asset/logo-icon/logo-eliteresto.png" alt="Logo EliteResto"><span class="nom-marque texte-or">EliteResto</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-check" aria-label="Ouvrir le menu">
+      <label class="bouton-menu" for="nav-toggle"><span class="icone-menu"></span></label>
+      <div class="menu-nav" id="menu-navigation">
+        <ul class="liste-nav">
+        <li><a class="lien-nav actif" href="index.html"><img class="ic" src="Asset/logo-icon/house.svg" alt="" aria-hidden="true">Accueil</a></li>
+        <li><a class="lien-nav" href="Pages/presentation.html"><img class="ic" src="Asset/logo-icon/info-circle.svg" alt="" aria-hidden="true">Présentation</a></li>
+        <li><a class="lien-nav" href="Pages/menu.html"><img class="ic" src="Asset/logo-icon/book.svg" alt="" aria-hidden="true">Menu</a></li>
+        <li><a class="lien-nav" href="Pages/reservation.html"><img class="ic" src="Asset/logo-icon/calendar-check.svg" alt="" aria-hidden="true">Réservation</a></li>
+        <li><a class="lien-nav" href="Pages/contact.html"><img class="ic" src="Asset/logo-icon/envelope.svg" alt="" aria-hidden="true">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main>
+    <section class="banniere">
+      <img class="banniere-fond" src="Asset/images/hero-plat.jpg" alt="Plat signature EliteResto : poisson grillé et bananes plantains">
+      <div class="banniere-voile"></div>
+      <div class="conteneur banniere-contenu">
+        <p class="surtitre apparition">Restaurant gastronomique</p>
+        <h1 class="apparition">Bienvenue chez <span class="texte-or">EliteResto</span></h1>
+        <p class="slogan apparition">Le goût de l'excellence, livré chez vous.</p>
+        <div class="boutons-banniere apparition">
+          <a href="Pages/menu.html" class="bouton bouton-or bouton-grand">Voir le menu</a>
+          <a href="Pages/reservation.html" class="bouton bouton-contour-or bouton-grand">Réserver une table</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="conteneur section-page">
+      <div class="grille-atouts">
+        <div><div class="atout"><img class="ic" src="Asset/logo-icon/fire.svg" alt="" aria-hidden="true"><h3>Cuisiné minute</h3><p>Des produits frais chaque jour.</p></div></div>
+        <div><div class="atout"><img class="ic" src="Asset/logo-icon/bicycle.svg" alt="" aria-hidden="true"><h3>Livraison rapide</h3><p>Chaud, directement chez vous.</p></div></div>
+        <div><div class="atout"><img class="ic" src="Asset/logo-icon/basket.svg" alt="" aria-hidden="true"><h3>Produits de qualité</h3><p>Des ingrédients choisis avec soin.</p></div></div>
+        <div><div class="atout"><img class="ic" src="Asset/logo-icon/star-fill.svg" alt="" aria-hidden="true"><h3>Qualité Elite</h3><p>Le soin dans chaque assiette.</p></div></div>
+      </div>
+    </section>
+
+    <section class="conteneur section-page" id="specialites">
+      <div class="titre-section"><span>Notre carte</span><h2>NOS SPÉCIALITÉS</h2></div>
+      <div class="grille-plats">
+        <div><article class="plat"><div class="plat-image"><img src="Asset/images/tilapia-braise.jpg" alt="Tilapia braisé" loading="lazy"><span class="plat-etiquette">Populaire</span></div><div class="plat-corps"><h3>Tilapia braisé</h3><p>Tilapia entier grillé, bananes plantains frites et sauce pili-pili.</p><span class="prix texte-or">18 000 FC</span></div></article></div>
+        <div><article class="plat"><div class="plat-image"><img src="Asset/images/burger-elite.jpg" alt="Burger Elite" loading="lazy"></div><div class="plat-corps"><h3>Burger Elite</h3><p>Bœuf grillé, cheddar, bacon, légumes frais et frites maison.</p><span class="prix texte-or">12 000 FC</span></div></article></div>
+        <div><article class="plat"><div class="plat-image"><img src="Asset/images/fondant-chocolat.jpg" alt="Fondant au chocolat" loading="lazy"><span class="plat-etiquette">Coup de cœur</span></div><div class="plat-corps"><h3>Fondant au chocolat</h3><p>Cœur coulant, glace vanille et feuille d'or.</p><span class="prix texte-or">7 000 FC</span></div></article></div>
+      </div>
+      <div class="bloc-bouton"><a href="Pages/menu.html" class="bouton bouton-contour-or">Voir tout le menu</a></div>
+    </section>
+
+    <section class="conteneur section-page">
+      <div class="titre-section"><span>Notre histoire</span><h2>À PROPOS DE NOUS</h2></div>
+      <div class="grille-duo">
+        <div><img class="image-apropos" src="Asset/images/about-chef.jpg" alt="Salle du restaurant EliteResto" loading="lazy"></div>
+        <div>
+          <h3 class="texte-or grand-titre">EliteResto</h3>
+          <span class="barre"></span>
+          <p class="texte-doux">Chez <b>EliteResto</b>, nous marions les saveurs de la cuisine congolaise et les grands classiques internationaux. Nos chefs travaillent des produits frais pour vous offrir une expérience raffinée, sur place ou à domicile.</p>
+          <a href="Pages/presentation.html" class="bouton bouton-or bouton-apropos">En savoir plus</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="conteneur section-page">
+      <div class="titre-section"><span>Venez nous voir</span><h2>HORAIRES ET LOCALISATION</h2></div>
+      <div class="grille-horaires">
+        <div><div class="info-contact"><span class="bulle"><img class="ic" src="Asset/logo-icon/clock-noir.svg" alt="" aria-hidden="true"></span><div><h3 class="titre-info">Horaires</h3><p class="texte-doux">Tous les jours, 10h – 23h</p></div></div></div>
+        <div><div class="info-contact"><span class="bulle"><img class="ic" src="Asset/logo-icon/geo-alt-noir.svg" alt="" aria-hidden="true"></span><div><h3 class="titre-info">Localisation</h3><p class="texte-doux">Kinshasa, République démocratique du Congo</p></div></div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="pied-page">
+    <div class="conteneur">
+      <div class="grille-pied">
+        <div>
+          <a class="marque" href="index.html"><img src="Asset/logo-icon/logo-eliteresto.png" alt=""><span class="nom-marque texte-or">EliteResto</span></a>
+          <p class="slogan-pied">Le goût de l'excellence, livré chez vous.</p>
+        </div>
+        <div class="liens-pied"><p class="titre-pied">Pages</p><a href="index.html">Accueil</a><a href="Pages/presentation.html">Présentation</a><a href="Pages/menu.html">Menu</a><a href="Pages/reservation.html">Réservation</a><a href="Pages/contact.html">Contact</a></div>
+        <div class="colonne-pied"><p class="titre-pied">Contact</p><a href="tel:+243835463797">0835463797</a><br><a href="tel:+243833927999">0833927999</a><br><a href="tel:+243835460396">0835460396</a><br></div>
+        <div class="colonne-pied"><p class="titre-pied">Adresse &amp; horaires</p><p><img class="ic" src="Asset/logo-icon/geo-alt.svg" alt="" aria-hidden="true">Kinshasa, RDC</p><p><img class="ic" src="Asset/logo-icon/clock.svg" alt="" aria-hidden="true">Tous les jours, 10h – 23h</p></div>
+      </div>
+      <p class="copyright">© 2026 EliteResto. Le goût de l'excellence, livré chez vous.</p>
+    </div>
+  </footer>
+</body>
+</html>
